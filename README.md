@@ -98,12 +98,12 @@ const angel = {
 
 <br/>
 
-<!-- ## 📊 GitHub Stats
+## 📊 GitHub Stats
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=angelobedvr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1E3A8A&icon_color=1E3A8A" alt="GitHub Stats" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=angelobedvr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1E3A8A" alt="Top Languages" height="170" />
-</div>
+</div> -->
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=angelobedvr&theme=tokyonight&hide_border=true&background=0D1117&ring=1E3A8A&fire=1E3A8A&currStreakLabel=1E3A8A" alt="GitHub Streak" />
@@ -111,7 +111,7 @@ const angel = {
 
 <br/>
 
-## 🏆 GitHub Trophies
+<!-- ## 🏆 GitHub Trophies
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=angelobedvr&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
